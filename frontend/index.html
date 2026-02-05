@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Checkbook</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <div class="app-header-main">
+          <h1>Checklist Workspace</h1>
+          <p class="subtitle">
+            Create multiple work files, each with its own tasks.
+          </p>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="board-main">
+          <div class="board-header">
+            <input
+              id="board-title"
+              class="board-title-input"
+              type="text"
+              placeholder="Work file name"
+            />
+            <span id="board-badge" class="board-badge">No work file</span>
+          </div>
+
+          <label class="field-label" for="board-description">Description</label>
+          <textarea
+            id="board-description"
+            class="board-description-input"
+            rows="3"
+            placeholder="Short description of this work file..."
+          ></textarea>
+
+          <div class="tasks-panel">
+            <form id="task-form" class="task-form">
+              <input
+                id="task-input"
+                class="task-input"
+                type="text"
+                placeholder="Add a new task..."
+                autocomplete="off"
+              />
+              <button class="task-add-btn" type="submit">Add</button>
+            </form>
+
+            <section class="task-list-section">
+              <ul id="task-list" class="task-list"></ul>
+              <div class="task-footer">
+                <span id="task-count">No items yet</span>
+                <button id="clear-completed" class="link-button" type="button">
+                  Clear completed
+                </button>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <aside class="board-sidebar">
+          <div class="sidebar-header">
+            <div class="sidebar-title-row">
+              <h2>Work files</h2>
+              <span id="board-total" class="sidebar-counter">0</span>
+            </div>
+            <button id="add-board" class="sidebar-add-btn" type="button">
+              + New work file
+            </button>
+          </div>
+          <ul id="board-list" class="board-list"></ul>
+        </aside>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
